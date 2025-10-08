@@ -1,0 +1,32 @@
+feature,importance
+Churn_binary,0.6690125574969122
+tenure,0.060943831275781235
+Contract_Two year,0.0483342596409848
+TotalCharges,0.04060079864666224
+InternetService_Fiber optic,0.03224693630184635
+MonthlyCharges,0.02352316037752642
+PaymentMethod_Electronic check,0.020200481316890364
+Contract_One year,0.011597151061344077
+OnlineSecurity_No internet service,0.00944597807152666
+OnlineSecurity_Yes,0.009207934405731007
+StreamingTV_No internet service,0.007404308952873716
+TechSupport_No internet service,0.007311939914113217
+TechSupport_Yes,0.0059706902594195
+InternetService_No,0.005809298064075981
+OnlineBackup_No internet service,0.005720655627099824
+PaperlessBilling_Yes,0.0051676852673796505
+StreamingMovies_No internet service,0.004560171791089586
+DeviceProtection_No internet service,0.004181053716487962
+PaymentMethod_Credit card (automatic),0.002928565768708664
+Dependents_Yes,0.0028903150894912795
+OnlineBackup_Yes,0.00283780225344014
+MultipleLines_Yes,0.0026820514047427896
+Partner_Yes,0.0026319283992435752
+gender_Male,0.002534653433138526
+StreamingMovies_Yes,0.0024927773172366352
+StreamingTV_Yes,0.0021402725273647768
+DeviceProtection_Yes,0.002137014644656298
+SeniorCitizen,0.002133628255833287
+PaymentMethod_Mailed check,0.0019155532407275726
+MultipleLines_No phone service,0.0007385323403603043
+PhoneService_Yes,0.00069801313731134
